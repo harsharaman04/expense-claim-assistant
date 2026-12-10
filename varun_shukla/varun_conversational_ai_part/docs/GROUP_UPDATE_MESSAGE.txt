@@ -1,0 +1,23 @@
+Hi everyone,
+
+I have prepared my assigned Conversational AI and Context Management module.
+
+Files prepared:
+1. conversation.py – session-based dialogue management, basic intent identification, collection of expense details, missing-field prompts, correction handling, summary and cancellation.
+2. tests/test_conversation.py – unit tests for the conversation flow and edge cases.
+3. docs/INTEGRATION_FOR_HARSHA.md – instructions to connect my module with the existing FastAPI /chat endpoint.
+4. docs/VARUN_CONTRIBUTION.md – my contribution details for the common assignment report.
+5. docs/TESTING_AND_RUN_GUIDE.md – instructions to run and test my module.
+
+The integration function is:
+process_message(session_id, message)
+
+It returns session_id, reply and status, matching the interface shared in the task-allocation document.
+
+Harsha, please replace the fixed response in main.py with the integration snippet in INTEGRATION_FOR_HARSHA.md.
+
+Navya, please share the exact function name, input parameters and return format of the expense validation function in expense_service.py. I have kept a validator hook ready, but I don't want to assume your function signature.
+
+I will run the tests, capture screenshots and push these files to our common GitHub repository after we confirm the integration.
+
+Thanks.
