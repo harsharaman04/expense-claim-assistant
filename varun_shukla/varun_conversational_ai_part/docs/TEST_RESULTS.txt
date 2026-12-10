@@ -1,0 +1,29 @@
+Command: python -m unittest discover -s tests -v
+
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.
+test_cancel_resets_claim (test_conversation.ConversationManagerTests.test_cancel_resets_claim) ... ok
+test_collects_amount_when_bare_number_is_answer (test_conversation.ConversationManagerTests.test_collects_amount_when_bare_number_is_answer) ... ok
+test_collects_category_and_asks_amount (test_conversation.ConversationManagerTests.test_collects_category_and_asks_amount) ... ok
+test_collects_description (test_conversation.ConversationManagerTests.test_collects_description) ... ok
+test_correction_amount (test_conversation.ConversationManagerTests.test_correction_amount) ... ok
+test_empty_message_rejected (test_conversation.ConversationManagerTests.test_empty_message_rejected) ... ok
+test_invalid_date_not_accepted (test_conversation.ConversationManagerTests.test_invalid_date_not_accepted) ... ok
+test_new_session_asks_category (test_conversation.ConversationManagerTests.test_new_session_asks_category) ... ok
+test_no_receipt (test_conversation.ConversationManagerTests.test_no_receipt) ... ok
+test_parses_date (test_conversation.ConversationManagerTests.test_parses_date) ... ok
+test_summary (test_conversation.ConversationManagerTests.test_summary) ... ok
+test_yes_receipt (test_conversation.ConversationManagerTests.test_yes_receipt) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.003s
+
+OK
